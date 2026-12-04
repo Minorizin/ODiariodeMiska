@@ -1170,15 +1170,15 @@ hr {
 }
 
 /* ---- Cores temáticas por artista ---- */
-/* ohyori — amarelo */
-.artist-card[data-artist-color="ohyori"]:hover {
+/* amarelo */
+.artist-card[data-artist-color="amarelo"]:hover {
     border-color: #e7d000 #6b6300 #6b6300 #e7d000;
     background: #2d2a10;
 }
-.artist-card[data-artist-color="ohyori"]:hover img {
+.artist-card[data-artist-color="amarelo"]:hover img {
     border-color: #6b6300 #e7d000 #e7d000 #6b6300;
 }
-.artist-card[data-artist-color="ohyori"]:hover .caption {
+.artist-card[data-artist-color="amarelo"]:hover .caption {
     background: #e7d000;
     color: #3a3500;
     border-color: #e7d000;
