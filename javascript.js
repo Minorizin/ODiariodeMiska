@@ -123,10 +123,10 @@ const previewData = {
     },
 
     folha018: {
-        title: "Dualidades",
-        image: "img/yin e yang.jpg",
-        description: "Um pequeno vislumbre das duas Filhas do Eterno, almas imortais unidas por um destino comum, equilibrando luz e contraste enquanto aprendem a se completar apesar de suas diferenças.",
-        status: "Disponível",
+        title: "Fechado.",
+        image: "img/fechado-preview.gif",
+        description: "Fechado por tempo indeterminado.",
+        status: "Indisponível",
         theme: "yellow"
     },
 
